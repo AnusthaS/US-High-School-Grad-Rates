@@ -1,0 +1,154 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* Stand-in for the PROC IMPORT of the Excel sheet: first 16 states per race group from GraduationRates */
+5          DATA WORK.GRADUATION;
+6          length State $ 16 Race $ 2 Region $ 9;
+7          infile datalines;
+8          input State $ GradRate Race $ Region $ Spending;
+9          datalines;
+90         ;
+91         run;
+
+NOTE: The data set WORK.GRADUATION has 80 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+92
+93         PROC PRINT DATA = graduation;
+94         run;
+
+NOTE: There were 80 observations read from the data set WORK.GRADUATION.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+95
+96         /*Question 1
+97         ANOVA test to see if there are differences in the graduation rate between races*/
+98         PROC ANOVA DATA = graduation;
+99         class race;
+100        model GradRate = race;
+101        means race / tukey hovtest = levene;
+102        RUN;
+103
+104        /*Failed Levene's test, so we use log transformation*/
+105        DATA GraduationT;
+NOTE: PROCEDURE ANOVA used (Total process time):
+      real time           0.41 seconds
+      cpu time            0.41 seconds
+      
+
+106        Set Graduation;
+107        logGrad = log (GradRate);
+108        sqGrad = GradRate**2;
+109        sqrtGrad = sqrt (GradRate);
+110        expGrad = exp (GradRate);
+111        RUN;
+
+NOTE: There were 80 observations read from the data set WORK.GRADUATION.
+NOTE: The data set WORK.GRADUATIONT has 80 observations and 9 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+112
+113        PROC ANOVA DATA = GraduationT;
+114        class race;
+115        model logGrad= race;
+116        means race / tukey hovtest = levene;
+117        RUN;
+118
+119        /*Question 2: Differences in graduation rates by race and by region*/
+120        /*interaction effect*/
+121        proc glm data = GraduationT;
+NOTE: PROCEDURE ANOVA used (Total process time):
+      real time           0.41 seconds
+      cpu time            0.41 seconds
+      
+
+122        class Region race;
+123        model GradRate = region*race/ ss1 ss2 ss3 ss4;
+124        run;
+125
+126        /*race as first main factor*/
+127        proc glm data = GraduationT;
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+128        class region race;
+129        model GradRate= race region race*region/ ss1 ss2 ss3 ss4;
+130        run;
+131        lsmeans race / pdiff = all adjust = tukey;
+132        run;
+133
+134        ods graphics on;
+135        proc glm data = GraduationT plot = meanplot (cl);
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.43 seconds
+      cpu time            0.43 seconds
+      
+
+NOTE: ODS Graphics is ON (format=SVG).
+136        class race region;
+137        model GradRate= race region race*region;
+138        lsmeans race / pdiff = all adjust = tukey;
+139        run;
+140        ods graphics off;
+141
+142        /*region as first main factor*/
+143        proc glm data = Graduation;
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.42 seconds
+      cpu time            0.42 seconds
+      
+
+NOTE: ODS Graphics is OFF.
+144        class region race;
+145        model GradRate= region race race*region/ ss1 ss2 ss3 ss4;
+146        run;
+147        lsmeans region/ pdiff = all adjust = tukey;
+148        run;
+149
+150        ods graphics on;
+151        proc format;
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.40 seconds
+      cpu time            0.40 seconds
+      
+
+NOTE: ODS Graphics is ON (format=SVG).
+152        value region
+153        1 = 'Northeast'
+154        2 = 'Midwest'
+155        3 = 'South'
+156        4 = 'West'
+157        ;
+158        proc glm data = Graduation plot = meanplot (cl);
+NOTE: Format REGION has been output.
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+159        class region race;
+160        model GradRate= region race race*region;
+161        lsmeans region / pdiff = all adjust = tukey;
+162        run;
+163        ods graphics off;
+164
+165
+166
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.39 seconds
+      cpu time            0.39 seconds
+      
+
+NOTE: ODS Graphics is OFF.

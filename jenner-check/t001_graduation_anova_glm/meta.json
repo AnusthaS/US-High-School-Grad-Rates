@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_graduation_anova_glm",
+  "source_file": "Graduation.sas",
+  "source_blob_sha": "9395a395981b81a18cd4887594368394fcafb8f7",
+  "source_commit": "da3f3b39204a94f3fe9b309708301d69e6379815",
+  "notes": "Questions 1 and 2 (ANOVA, GLM with Tukey lsmeans) of Graduation.sas; the Excel PROC IMPORT is replaced by an 80-row datalines sample of the GraduationRates sheet (16 states per race group). Question 3 (NHANEStrans) is not included since its data is not in the repo."
+}
