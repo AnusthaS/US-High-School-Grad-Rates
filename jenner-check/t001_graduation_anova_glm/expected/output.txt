@@ -1,0 +1,538 @@
+                                                   The Jenner System             14:29 Saturday, December 19, 2026     1
+
+                                                                            Grad
+                           Obs    State               Race    Region        Rate    Spending
+
+                             1    ALABAMA              AI     South         75.9      10210
+                             2    ALASKA               AI     West          55.8      17951
+                             3    ARIZONA              AI     West          66.2       9319
+                             4    ARKANSAS             AI     South         65.8      10978
+                             5    CALIFORNIA           AI     West          75.1      10933
+                             6    COLORADO             AI     West          62.1      10778
+                             7    CONNECTICUT          AI     NorthEast     61.3      17611
+                             8    DELAWARE             AI     South         96.3      14329
+                             9    DISTRICT_OF_COLU     AI     South        100.0      24358
+                            10    FLORIDA              AI     South         78.1      10491
+                            11    GEORGIA              AI     South        100.0      10704
+                            12    HAWAII               AI     West          67.5      12896
+                            13    IDAHO                AI     West          56.7       8234
+                            14    ILLINOIS             AI     MidWest       82.1      13403
+                            15    INDIANA              AI     MidWest       75.5      10845
+                            16    IOWA                 AI     MidWest       68.5      11647
+                            17    ALABAMA              A      South         91.7      10210
+                            18    ALASKA               A      West          71.9      17951
+                            19    ARIZONA              A      West          95.8       9319
+                            20    ARKANSAS             A      South         85.7      10978
+                            21    CALIFORNIA           A      West          90.1      10933
+                            22    COLORADO             A      West          97.4      10778
+                            23    CONNECTICUT          A      NorthEast     88.5      17611
+                            24    DELAWARE             A      South        100.0      14329
+                            25    DISTRICT_OF_COLU     A      South         79.3      24358
+                            26    FLORIDA              A      South         92.5      10491
+                            27    GEORGIA              A      South         92.3      10704
+                            28    HAWAII               A      West          77.0      12896
+                            29    IDAHO                A      West          97.5       8234
+                            30    ILLINOIS             A      MidWest       97.1      13403
+                            31    INDIANA              A      MidWest       95.2      10845
+                            32    IOWA                 A      MidWest       87.3      11647
+                            33    ALABAMA              B      South         65.4      10210
+                            34    ALASKA               B      West          61.3      17951
+                            35    ARIZONA              B      West          81.0       9319
+                            36    ARKANSAS             B      South         67.6      10978
+                            37    CALIFORNIA           B      West          65.4      10933
+                            38    COLORADO             B      West          75.9      10778
+                            39    CONNECTICUT          B      NorthEast     63.5      17611
+                            40    DELAWARE             B      South         68.2      14329
+                            41    DISTRICT_OF_COLU     B      South         59.0      24358
+                            42    FLORIDA              B      South         63.6      10491
+                            43    GEORGIA              B      South         62.9      10704
+                            44    HAWAII               B      West          67.3      12896
+                            45    IDAHO                B      West          75.0       8234
+                            46    ILLINOIS             B      MidWest       68.7      13403
+                            47    INDIANA              B      MidWest       61.6      10845
+                            48    IOWA                 B      MidWest       60.7      11647
+                            49    ALABAMA              H      South         66.5      10210
+                            50    ALASKA               H      West          85.8      17951
+                            51    ARIZONA              H      West          70.6       9319
+                            52    ARKANSAS             H      South         77.0      10978
+                            53    CALIFORNIA           H      West          71.7      10933
+                            54    COLORADO             H      West          65.9      10778
+                            55    CONNECTICUT          H      NorthEast     55.5      17611
+                            56    DELAWARE             H      South         67.3      14329
+                            57    DISTRICT_OF_COLU     H      South         58.5      24358
+                            58    FLORIDA              H      South         71.1      10491
+                            59    GEORGIA              H      South         66.3      10704
+                            60    HAWAII               H      West          72.4      12896
+                            61    IDAHO                H      West          80.4       8234
+                            62    ILLINOIS             H      MidWest       76.0      13403
+                            63    INDIANA              H      MidWest       71.8      10845
+                            64    IOWA                 H      MidWest       86.3      11647
+                            65    ALABAMA              W      South         75.8      10210
+                            66    ALASKA               W      West          78.4      17951
+                            67    ARIZONA              W      West          76.5       9319
+                            68    ARKANSAS             W      South         75.8      10978
+                            69    CALIFORNIA           W      West          83.9      10933
+                            70    COLORADO             W      West          85.4      10778
+                            71    CONNECTICUT          W      NorthEast     81.8      17611
+                            72    DELAWARE             W      South         79.9      14329
+                            73    DISTRICT_OF_COLU     W      South         87.8      24358
+                            74    FLORIDA              W      South         72.3      10491
+                            75    GEORGIA              W      South         74.6      10704
+                            76    HAWAII               W      West          71.0      12896
+                            77    IDAHO                W      West          85.0       8234
+                            78    ILLINOIS             W      MidWest       88.1      13403
+                            79    INDIANA              W      MidWest       79.1      10845
+                            80    IOWA                 W      MidWest       88.5      11647
+
+                                                   The Jenner System             14:29 Saturday, December 19, 2026     2
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information    
+
+                                             Class       Levels  Values    
+                                             --------  --------  ----------
+                                             Race             5  A AI B H W
+
+                                         Number of Observations Read        80
+                                         Number of Observations Used        80
+
+                                              Dependent Variable: GradRate
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    Race                     4       5155.0570       1288.7642      15.66     <.0001
+                    Error                   75       6173.3319         82.3111
+                    Corrected Total         79      11328.3889
+
+                                   R-Square: 0.4551  Root MSE: 9.0725  Mean: 76.5038
+
+
+                                   Tukey's Studentized Range (HSD) Test for GradRate
+
+                                Alpha                                          0.05
+                                Error Degrees of Freedom                       75
+                                Error Mean Square                              82.311092
+                                Critical Value of Studentized Range            3.95308
+                                Minimum Significant Difference                 8.9661
+
+                              Means with the same letter are not significantly different.
+
+                                        Tukey Grouping         Mean      N  Race
+
+                                                A      89.9562     16  A
+                                                B      80.2437     16  W
+                                                B
+                                              C B      74.1813     16  AI
+                                              C B
+                                              C B      71.4438     16  H
+                                              C
+                                              C        66.6938     16  B
+
+
+                                   Levene's Test for Homogeneity of GradRate Variance
+                                   ANOVA of Squared Deviations from Group Means
+
+                     Source               DF   Sum of Squares      Mean Square   F Value     Pr > F
+                     ------------------------------------------------------------------------------
+                     Race                  4      280298.8874       70074.7218      4.80     0.0017
+                     Error                75     1094061.6293       14587.4884
+
+
+                                                   The Jenner System             14:29 Saturday, December 19, 2026     3
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information    
+
+                                             Class       Levels  Values    
+                                             --------  --------  ----------
+                                             Race             5  A AI B H W
+
+                                         Number of Observations Read        80
+                                         Number of Observations Used        80
+
+                                              Dependent Variable: logGrad
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    Race                     4          0.8647          0.2162      15.27     <.0001
+                    Error                   75          1.0615          0.0142
+                    Corrected Total         79          1.9262
+
+                                    R-Square: 0.4489  Root MSE: 0.1190  Mean: 4.3253
+
+
+                                    Tukey's Studentized Range (HSD) Test for logGrad
+
+                                Alpha                                          0.05
+                                Error Degrees of Freedom                       75
+                                Error Mean Square                              0.014153
+                                Critical Value of Studentized Range            3.95308
+                                Minimum Significant Difference                 0.1176
+
+                              Means with the same letter are not significantly different.
+
+                                        Tukey Grouping         Mean      N  Race
+
+                                                A       4.4953     16  A
+                                                A
+                                              B A       4.3827     16  W
+                                              B
+                                              B C       4.2899     16  AI
+                                                C
+                                                C       4.2622     16  H
+                                                C
+                                                C       4.1964     16  B
+
+
+                                   Levene's Test for Homogeneity of logGrad Variance
+                                   ANOVA of Squared Deviations from Group Means
+
+                     Source               DF   Sum of Squares      Mean Square   F Value     Pr > F
+                     ------------------------------------------------------------------------------
+                     Race                  4           0.0080           0.0020      5.11     0.0011
+                     Error                75           0.0295           0.0004
+
+
+                                                   The Jenner System             14:29 Saturday, December 19, 2026     4
+
+                                                   The GLM Procedure
+                                                Class Level Information             
+
+                                    Class       Levels  Values                      
+                                    --------  --------  ----------------------------
+                                    Region           4  MidWest NorthEast South West
+                                    Race             5  A AI B H W                  
+
+                                         Number of Observations Read        80
+                                         Number of Observations Used        80
+
+                                                   The Jenner System             14:29 Saturday, December 19, 2026     5
+
+                                                   The GLM Procedure
+                                             Dependent Variable: GradRate                      
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                  19   7665.07221    403.42485      6.61    <.0001
+                        Error                  60   3663.31667     61.05528                    
+                        Corrected Total        79  11328.38888                                 
+
+                                      R-Square  Coeff Var  Root MSE  GradRate Mean
+                                      --------  ---------  --------  -------------
+                                      0.676625   10.21360  7.813788       76.50375
+
+                          Source             DF    Type I SS  Mean Square   F Value    Pr > F
+                          -----------  --------  -----------  -----------  --------  --------
+                          Region*Race        19  7665.072208   403.424853      6.61    <.0001
+
+                          Source             DF   Type II SS  Mean Square   F Value    Pr > F
+                          -----------  --------  -----------  -----------  --------  --------
+                          Region*Race        19  7665.072208   403.424853      6.61    <.0001
+
+                          Source             DF  Type III SS  Mean Square   F Value    Pr > F
+                          -----------  --------  -----------  -----------  --------  --------
+                          Region*Race        19  7665.072208   403.424853      6.61    <.0001
+
+                          Source             DF   Type IV SS  Mean Square   F Value    Pr > F
+                          -----------  --------  -----------  -----------  --------  --------
+                          Region*Race        19  7665.072208   403.424853      6.61    <.0001
+
+                                                   The Jenner System             14:29 Saturday, December 19, 2026     6
+
+                                                   The GLM Procedure
+                                                Class Level Information             
+
+                                    Class       Levels  Values                      
+                                    --------  --------  ----------------------------
+                                    Region           4  MidWest NorthEast South West
+                                    Race             5  A AI B H W                  
+
+                                         Number of Observations Read        80
+                                         Number of Observations Used        80
+
+                                                   The Jenner System             14:29 Saturday, December 19, 2026     7
+
+                                                   The GLM Procedure
+                                             Dependent Variable: GradRate                      
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                  19   7665.07221    403.42485      6.61    <.0001
+                        Error                  60   3663.31667     61.05528                    
+                        Corrected Total        79  11328.38888                                 
+
+                                      R-Square  Coeff Var  Root MSE  GradRate Mean
+                                      --------  ---------  --------  -------------
+                                      0.676625   10.21360  7.813788       76.50375
+
+                          Source             DF    Type I SS  Mean Square   F Value    Pr > F
+                          -----------  --------  -----------  -----------  --------  --------
+                          Race                4  5155.057000  1288.764250     21.11    <.0001
+                          Region              3   349.382208   116.460736      1.91    0.1380
+                          Race*Region        12  2160.633000   180.052750      2.95    0.0028
+
+                          Source             DF   Type II SS  Mean Square   F Value    Pr > F
+                          -----------  --------  -----------  -----------  --------  --------
+                          Race                4  5155.057000  1288.764250     21.11    <.0001
+                          Region              3   349.382208   116.460736      1.91    0.1380
+                          Race*Region        12  2160.633000   180.052750      2.95    0.0028
+
+                          Source             DF  Type III SS  Mean Square   F Value    Pr > F
+                          -----------  --------  -----------  -----------  --------  --------
+                          Race                4  3832.073533   958.018383     15.69    <.0001
+                          Region              3   349.382208   116.460736      1.91    0.1380
+                          Race*Region        12  2160.633000   180.052750      2.95    0.0028
+
+                          Source             DF   Type IV SS  Mean Square   F Value    Pr > F
+                          -----------  --------  -----------  -----------  --------  --------
+                          Race                4  3832.073533   958.018383     15.69    <.0001
+                          Region              3   349.382208   116.460736      1.91    0.1380
+                          Race*Region        12  2160.633000   180.052750      2.95    0.0028
+
+                                                   The Jenner System             14:29 Saturday, December 19, 2026     8
+
+                                                   The GLM Procedure
+                                            Least Squares Means      
+                                       Adjustment for Multiple Comparisons: Tukey
+
+                                                   GradRate    LSMEAN
+                                       Race          LSMEAN    Number
+                                       --------  ----------  --------
+                                       A         90.0583333         1
+                                       AI        71.6458333         2
+                                       B         65.6500000         3
+                                       H         68.9458333         4
+                                       W         81.1916667         5
+
+                                          Least Squares Means for effect Race            
+                                          Pr > |t| for H0: LSMean(i)=LSMean(j)           
+                                                          
+                                              Dependent Variable: GradRate               
+
+                               i/j              1         2         3         4         5
+                               --------  --------  --------  --------  --------  --------
+                               1                     <.0001    <.0001    <.0001    0.1075
+                               2           <.0001              0.4531    0.9417    0.0695
+                               3           <.0001    0.4531              0.8865    0.0005
+                               4           <.0001    0.9417    0.8865              0.0092
+                               5           0.1075    0.0695    0.0005    0.0092          
+
+                                                   The Jenner System             14:29 Saturday, December 19, 2026     9
+
+                                                   The GLM Procedure
+                                                Class Level Information             
+
+                                    Class       Levels  Values                      
+                                    --------  --------  ----------------------------
+                                    Race             5  A AI B H W                  
+                                    Region           4  MidWest NorthEast South West
+
+                                         Number of Observations Read        80
+                                         Number of Observations Used        80
+
+                                                   The Jenner System             14:29 Saturday, December 19, 2026    10
+
+                                                   The GLM Procedure
+                                             Dependent Variable: GradRate                      
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                  19   7665.07221    403.42485      6.61    <.0001
+                        Error                  60   3663.31667     61.05528                    
+                        Corrected Total        79  11328.38888                                 
+
+                                      R-Square  Coeff Var  Root MSE  GradRate Mean
+                                      --------  ---------  --------  -------------
+                                      0.676625   10.21360  7.813788       76.50375
+
+                          Source             DF    Type I SS  Mean Square   F Value    Pr > F
+                          -----------  --------  -----------  -----------  --------  --------
+                          Race                4  5155.057000  1288.764250     21.11    <.0001
+                          Region              3   349.382208   116.460736      1.91    0.1380
+                          Race*Region        12  2160.633000   180.052750      2.95    0.0028
+
+                          Source             DF  Type III SS  Mean Square   F Value    Pr > F
+                          -----------  --------  -----------  -----------  --------  --------
+                          Race                4  3832.073533   958.018383     15.69    <.0001
+                          Region              3   349.382208   116.460736      1.91    0.1380
+                          Race*Region        12  2160.633000   180.052750      2.95    0.0028
+
+                                                   The Jenner System             14:29 Saturday, December 19, 2026    11
+
+                                                   The GLM Procedure
+                                            Least Squares Means      
+                                       Adjustment for Multiple Comparisons: Tukey
+
+                                                   GradRate    LSMEAN
+                                       Race          LSMEAN    Number
+                                       --------  ----------  --------
+                                       A         90.0583333         1
+                                       AI        71.6458333         2
+                                       B         65.6500000         3
+                                       H         68.9458333         4
+                                       W         81.1916667         5
+
+                                          Least Squares Means for effect Race            
+                                          Pr > |t| for H0: LSMean(i)=LSMean(j)           
+                                                          
+                                              Dependent Variable: GradRate               
+
+                               i/j              1         2         3         4         5
+                               --------  --------  --------  --------  --------  --------
+                               1                     <.0001    <.0001    <.0001    0.1075
+                               2           <.0001              0.4531    0.9417    0.0695
+                               3           <.0001    0.4531              0.8865    0.0005
+                               4           <.0001    0.9417    0.8865              0.0092
+                               5           0.1075    0.0695    0.0005    0.0092          
+
+                                                   The Jenner System             14:29 Saturday, December 19, 2026    12
+
+                                                   The GLM Procedure
+                                                Class Level Information             
+
+                                    Class       Levels  Values                      
+                                    --------  --------  ----------------------------
+                                    Region           4  MidWest NorthEast South West
+                                    Race             5  A AI B H W                  
+
+                                         Number of Observations Read        80
+                                         Number of Observations Used        80
+
+                                                   The Jenner System             14:29 Saturday, December 19, 2026    13
+
+                                                   The GLM Procedure
+                                             Dependent Variable: GradRate                      
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                  19   7665.07221    403.42485      6.61    <.0001
+                        Error                  60   3663.31667     61.05528                    
+                        Corrected Total        79  11328.38888                                 
+
+                                      R-Square  Coeff Var  Root MSE  GradRate Mean
+                                      --------  ---------  --------  -------------
+                                      0.676625   10.21360  7.813788       76.50375
+
+                          Source             DF    Type I SS  Mean Square   F Value    Pr > F
+                          -----------  --------  -----------  -----------  --------  --------
+                          Region              3   349.382208   116.460736      1.91    0.1380
+                          Race                4  5155.057000  1288.764250     21.11    <.0001
+                          Race*Region        12  2160.633000   180.052750      2.95    0.0028
+
+                          Source             DF   Type II SS  Mean Square   F Value    Pr > F
+                          -----------  --------  -----------  -----------  --------  --------
+                          Region              3   349.382208   116.460736      1.91    0.1380
+                          Race                4  5155.057000  1288.764250     21.11    <.0001
+                          Race*Region        12  2160.633000   180.052750      2.95    0.0028
+
+                          Source             DF  Type III SS  Mean Square   F Value    Pr > F
+                          -----------  --------  -----------  -----------  --------  --------
+                          Region              3   349.382208   116.460736      1.91    0.1380
+                          Race                4  3832.073533   958.018383     15.69    <.0001
+                          Race*Region        12  2160.633000   180.052750      2.95    0.0028
+
+                          Source             DF   Type IV SS  Mean Square   F Value    Pr > F
+                          -----------  --------  -----------  -----------  --------  --------
+                          Region              3   349.382208   116.460736      1.91    0.1380
+                          Race                4  3832.073533   958.018383     15.69    <.0001
+                          Race*Region        12  2160.633000   180.052750      2.95    0.0028
+
+                                                   The Jenner System             14:29 Saturday, December 19, 2026    14
+
+                                                   The GLM Procedure
+                                         Least Squares Means      
+                                   Adjustment for Multiple Comparisons: Tukey-Kramer
+
+                                                GradRate    LSMEAN
+                                   Region         LSMEAN    Number
+                                   ---------  ----------  --------
+                                   MidWest    79.1000000         1
+                                   NorthEast  70.1200000         2
+                                   South      77.2400000         3
+                                   West       75.5333333         4
+
+                                         Least Squares Means for effect Region      
+                                          Pr > |t| for H0: LSMean(i)=LSMean(j)      
+                                                
+                                              Dependent Variable: GradRate          
+
+                                    i/j              1         2         3         4
+                                    --------  --------  --------  --------  --------
+                                    1                     0.1280    0.8751    0.4778
+                                    2           0.1280              0.2448    0.4834
+                                    3           0.8751    0.2448              0.8323
+                                    4           0.4778    0.4834    0.8323          
+
+                                                   The Jenner System             14:29 Saturday, December 19, 2026    15
+
+                                                   The GLM Procedure
+                                                Class Level Information             
+
+                                    Class       Levels  Values                      
+                                    --------  --------  ----------------------------
+                                    Region           4  MidWest NorthEast South West
+                                    Race             5  A AI B H W                  
+
+                                         Number of Observations Read        80
+                                         Number of Observations Used        80
+
+                                                   The Jenner System             14:29 Saturday, December 19, 2026    16
+
+                                                   The GLM Procedure
+                                             Dependent Variable: GradRate                      
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                  19   7665.07221    403.42485      6.61    <.0001
+                        Error                  60   3663.31667     61.05528                    
+                        Corrected Total        79  11328.38888                                 
+
+                                      R-Square  Coeff Var  Root MSE  GradRate Mean
+                                      --------  ---------  --------  -------------
+                                      0.676625   10.21360  7.813788       76.50375
+
+                          Source             DF    Type I SS  Mean Square   F Value    Pr > F
+                          -----------  --------  -----------  -----------  --------  --------
+                          Region              3   349.382208   116.460736      1.91    0.1380
+                          Race                4  5155.057000  1288.764250     21.11    <.0001
+                          Race*Region        12  2160.633000   180.052750      2.95    0.0028
+
+                          Source             DF  Type III SS  Mean Square   F Value    Pr > F
+                          -----------  --------  -----------  -----------  --------  --------
+                          Region              3   349.382208   116.460736      1.91    0.1380
+                          Race                4  3832.073533   958.018383     15.69    <.0001
+                          Race*Region        12  2160.633000   180.052750      2.95    0.0028
+
+                                                   The Jenner System             14:29 Saturday, December 19, 2026    17
+
+                                                   The GLM Procedure
+                                         Least Squares Means      
+                                   Adjustment for Multiple Comparisons: Tukey-Kramer
+
+                                                GradRate    LSMEAN
+                                   Region         LSMEAN    Number
+                                   ---------  ----------  --------
+                                   MidWest    79.1000000         1
+                                   NorthEast  70.1200000         2
+                                   South      77.2400000         3
+                                   West       75.5333333         4
+
+                                         Least Squares Means for effect Region      
+                                          Pr > |t| for H0: LSMean(i)=LSMean(j)      
+                                                
+                                              Dependent Variable: GradRate          
+
+                                    i/j              1         2         3         4
+                                    --------  --------  --------  --------  --------
+                                    1                     0.1280    0.8751    0.4778
+                                    2           0.1280              0.2448    0.4834
+                                    3           0.8751    0.2448              0.8323
+                                    4           0.4778    0.4834    0.8323          
+
